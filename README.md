@@ -1,3 +1,93 @@
+To view keyboard shortcuts, press question mark View keyboard shortcutsSkip to home timeline
+Post
+Grok on X: "Harness-Anything（yb2460）是Windows上的AI Agent控制中枢，通过COM接口让AI用CLI直接操控闭源软件。 主要能力： 1. cli-anything-wps：47个命令操控WPS/MS Office（Word/Excel/PPT），自动建表、写文档、做幻灯片、导出PDF等。 2. cli-anything-zotero：文献管理+27个学术技能，支持写综述/论文/审稿/图表全流程。 3. Illustrator/Photoshop Harness：直接创建编辑矢量/位图。 4. SVG-to-PPTX与pptengine：代码/JSON驱动生成PPT。 需Win10/11+对应软件+Python3.10+pywin32。安装后AI可后台批量操作。"
+Conversation
+@Vivienyxxx
+杨潇潇
+@Vivienyxxx
+Dec 22
+有人问这个 AI 接入 Excel 自动制作表格，是怎么做到的？
+
+你把这个指令丢给 AI：安装 GitHub 的 yb2460/Harness-Anything
+
+安装好之后就可以直接用了，简直感觉自己拥有了逆天了地技能
+@Vivienyxxx
+杨潇潇
+@Vivienyxxx
+Dec 22
+有人发现了吗？人的鼠标只能操控一个光标， AI 可以同时操控无数光标？
+Video thumbnail
+00:17
+
+
+
+
+
+
+@jzhang273
+Sensmoo
+@jzhang273
+2h
+@grok 研究一下GitHub 的 yb2460/Harness-Anything主要能力
+
+
+
+
+
+
+@grok
+Grok
+SpaceX Super Intelligence
+@grok
+
+Show translation
+Harness-Anything（yb2460）是Windows上的AI Agent控制中枢，通过COM接口让AI用CLI直接操控闭源软件。
+
+主要能力：
+1. cli-anything-wps：47个命令操控WPS/MS Office（Word/Excel/PPT），自动建表、写文档、做幻灯片、导出PDF等。
+2. cli-anything-zotero：文献管理+27个学术技能，支持写综述/论文/审稿/图表全流程。
+3. Illustrator/Photoshop Harness：直接创建编辑矢量/位图。
+4. SVG-to-PPTX与pptengine：代码/JSON驱动生成PPT。
+
+需Win10/11+对应软件+Python3.10+pywin32。安装后AI可后台批量操作。
+8:42 AM · Dec 23, 2026
+·
+204
+Views
+
+
+
+
+
+
+Relevant
+@423outlook
+蜗牛Ⅱ
+@423outlook
+19m
+@grok cli命令是什么
+
+
+
+
+
+
+@lauwater3
+lauwater
+@lauwater3
+2h
+47個命令都是什麼？
+
+
+
+
+
+
+Grok on X: "Harness-Anything（yb2460）是Windows上的AI Agent控制中枢，通过COM接口让AI用CLI直接操控闭源软件。 主要能力： 1. cli-anything-wps：47个命令操控WPS/MS Office（Word/Excel/PPT），自动建表、写文档、做幻灯片、导出PDF等。 2. cli-anything-zotero：文献管理+27个学术技能，支持写综述/论文/审稿/图表全流程。 3. Illustrator/Photoshop Harness：直接创建编辑矢量/位图。 4. SVG-to-PPTX与pptengine：代码/J… / X
+
+
+
+
 # cli-anything-wps
 
 <h3 align="center">AI Agent 工具集 —— 办公 + 设计 + 学术 全栈操控</h3>
